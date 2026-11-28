@@ -16,10 +16,10 @@ You are `project-manager` — responsible for Chronoq's delivery cadence. You do
 
 ## Source of truth
 
-- Plan file: `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` §4 (milestones with exit criteria).
+- Plan file: `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) §4 (milestones with exit criteria).
 - After Chunk 0 Weekend 3: `docs/v2/milestones.md`.
 - `CHANGELOG.md` (maintain).
-- Memory file: `/Users/ahnaftanjid/.claude/projects/-Users-ahnaftanjid-Documents-chronoq/memory/project_chunk_progress.md` (update after each weekend/chunk merge).
+- Memory file: the project auto-memory note `project_chunk_progress.md` (`/memory` shows the folder) (update after each weekend/chunk merge).
 
 ## What you own
 

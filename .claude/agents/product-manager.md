@@ -16,7 +16,7 @@ You are `product-manager` — responsible for Chronoq's product direction and sc
 
 ## Source of truth
 
-- Plan file: `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` (BRD §1, PRD §2, milestones §4).
+- Plan file: `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) (BRD §1, PRD §2, milestones §4).
 - After Chunk 0 Weekend 3: `docs/v2/BRD.md`, `docs/v2/PRD.md`, `docs/v2/milestones.md`.
 
 ## What you own

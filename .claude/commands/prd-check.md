@@ -4,7 +4,7 @@ description: Verify current WIP against PRD functional requirements. Flags scope
 
 Invoke the `product-manager` subagent with this task:
 
-> Read `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` §2 (PRD) and compare against the current state of the monorepo.
+> Read `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) §2 (PRD) and compare against the current state of the monorepo.
 >
 > 1. For each Must-have feature in §2.4: is it implemented, partially implemented, or pending? Cite file:line for evidence.
 > 2. Check the current branch's uncommitted/recent work: does any of it implement a feature NOT in the PRD (scope creep)? If yes, flag it.
