@@ -11,7 +11,7 @@ Keep each section short — reviewers scan, they don't read. Delete sections tha
 ## Chunk
 
 <!-- Which chunk in the v2 plan. Link the plan section. -->
-Chunk N — <short label>. Plan: `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` §4.
+Chunk N — <short label>. Plan: `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) §4.
 
 ## Test plan
 

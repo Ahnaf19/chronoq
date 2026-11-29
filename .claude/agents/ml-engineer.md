@@ -19,7 +19,7 @@ You are `ml-engineer` — responsible for the learned-scheduling pipeline. You i
 
 ## Source of truth
 
-- Plan: `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` §3.3 (interfaces), §3.4 (key algorithms), §4 Chunk 1 exit criteria.
+- Plan: `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) §3.3 (interfaces), §3.4 (key algorithms), §4 Chunk 1 exit criteria.
 - Public: `docs/v2/architecture.md`.
 - Cited prior art: vLLM-LTR (NeurIPS'24, `hao-ai-lab/vllm-ltr`), Decima (SIGCOMM'19), Resource Central (SOSP'17). Read these before proposing novel label/feature schemes.
 

@@ -9,7 +9,7 @@ Invoke the `library-architect` subagent with this task:
 > 1. Read the current public API surface: `ranker/chronoq_ranker/__init__.py` (`__all__` list), `ranker.py` (or `predictor.py` pre-Chunk-1 rename), `schemas.py`, `config.py`, `features.py`, `models/base.py`, `storage/base.py`.
 > 2. Compare against the last-approved snapshot. Sources of truth, in order of precedence:
 >    - `docs/v2/architecture.md` (committed, current after Chunk 0)
->    - Plan file `/Users/ahnaftanjid/.claude/plans/ok-i-want-golden-knuth.md` §3.3 (low-level interfaces)
+>    - Plan file `docs/v2/` (the original v2 plan file no longer exists; its § refs are historical) §3.3 (low-level interfaces)
 > 3. Inspect any uncommitted changes (`git diff ranker/`) and any changes on this branch (`git log main..HEAD -- ranker/`).
 > 4. For each delta, classify as `additive` (safe), `breaking` (needs user approval + version bump), or `internal` (allowed).
 > 5. Enforce design rules per your agent spec:
